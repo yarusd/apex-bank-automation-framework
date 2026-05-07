@@ -1,0 +1,5 @@
+BANK_URL = "https://my-vault-bank-app.base44.app/#"
+USER_NAME = "standard_user"
+PASSWORD = "secret_sauce"
+LOGIN_ERROR_MESSAGE = "Epic sadface"
+EXPECTED_HOME_HEADER = "Products"

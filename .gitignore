@@ -1,0 +1,23 @@
+# Virtual Environments
+venv/
+.env
+ENV/
+
+# Python cache
+__pycache__
+*.py[cod]
+*$py.class
+
+# Allure Reports and Results
+allure-results/
+allure-report/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+allure-results/
